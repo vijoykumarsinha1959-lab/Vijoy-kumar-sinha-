@@ -1,0 +1,23 @@
+/* Simple responsive styles for the site */
+:root{
+  --bg:#ffffff;
+  --muted:#666;
+  --accent:#0b5cff;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5;margin:0;background:var(--bg);color:#111}
+.container{max-width:900px;margin:0 auto;padding:1rem}
+.site-header{background:#f6f8fb;padding:1.5rem 0;border-bottom:1px solid #e6e9ef}
+.site-header h1{margin:0;font-size:1.6rem}
+.tagline{color:var(--muted);margin:0.25rem 0}
+.nav{margin-top:0.5rem}
+.nav a{margin-right:1rem;color:var(--accent);text-decoration:none}
+main{padding:1.5rem 0}
+h2{font-size:1.25rem;margin-top:0}
+ul{padding-left:1.25rem}
+.site-footer{border-top:1px solid #e6e9ef;padding:1rem 0;color:var(--muted);font-size:0.9rem;margin-top:2rem}
+
+@media(min-width:640px){
+  .site-header{display:flex;align-items:center;justify-content:space-between}
+  .nav{margin-top:0}
+}
